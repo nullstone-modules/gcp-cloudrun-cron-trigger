@@ -1,0 +1,17 @@
+org_name: nullstone
+name: gcp-cloudrun-cron-trigger
+friendly_name: Cron Trigger for Cloud Run
+description: Triggers a Cloud Run Job on a cron schedule using Cloud Scheduler
+category: capability
+subcategory: events
+provider_types:
+    - gcp
+platform: cloudrun
+subplatform: cloudscheduler
+type: ""
+appCategories:
+    - container
+is_public: true
+tool_name: opentofu
+include: []
+source_url: https://github.com/nullstone-modules/gcp-cloudrun-cron-trigger
