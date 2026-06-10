@@ -67,8 +67,8 @@ else:
 ```
 
 > **Note:** these env vars are injected as per-execution overrides. They do not show up in the Job's static
-> configuration in the GCP console — they are added at run time by Cloud Scheduler. A manual run (via the
-> console, `gcloud`, or the Nullstone UI) does **not** set them, which is how your app tells the two apart.
+> configuration in the GCP console — they are added at run time by Cloud Scheduler. A manual run (`nullstone run`)
+> instead sets `NULLSTONE_TRIGGER=manual`, so your app tells the two apart by the value of `NULLSTONE_TRIGGER`.
 
 ## How to monitor (optional)
 
